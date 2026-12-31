@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dslb"
+version = "0.71.4"
+description = "DS'Local base (DSLB) — 本地原生内容库与订阅中心"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "PySide6-Essentials>=6.8,<7",
+    "PySide6-Addons>=6.8,<7",
+    "av>=14",
+    "Pillow>=10",
+    "pillow-heif>=1.0",
+    "rawpy>=0.24",
+    "mutagen>=1.47",
+    "pypdfium2>=4.30",
+    "py7zr>=1.0",
+    "mpv>=1.0.8",
+    "pycryptodome>=3.20",
+    "qrcode>=7.4",
+    "requests>=2.31",
+    "yt-dlp>=2025.1.1",
+    "libtorrent>=2.1.3",
+    "segno>=1.6",
+    "aria2p>=0.13",
+    "PySide6-WebEngine>=6.8,<7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pyinstaller>=6.22"]
+
+[project.scripts]
+dslb = "dslb.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+dslb = ["ui/assets/*.png", "ui/assets/*.txt", "vendor/mpv/*.dll", "vendor/mpv/*.txt", "vendor/7zip/*.exe", "vendor/7zip/*.dll", "vendor/7zip/*.txt"]
+dslb_downloader = ["ui/assets/**/*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+# 禁用 pytest 的 faulthandler：libmpv/FFmpeg 事件线程在 Windows 上会抛出内部 SEH 异常，
+# faulthandler 会将其误判成 "Windows fatal exception: code 0xe24c4a02" 并偶发导致测试进程访问冲突（exit 3221225477）。
+# 关闭后 pytest 不再安装该异常钩子；如需调试崩溃可临时加 -p faulthandler 启用。
+addopts = "-q -p no:faulthandler"

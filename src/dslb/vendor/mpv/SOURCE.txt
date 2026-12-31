@@ -1,0 +1,7 @@
+﻿Source: https://github.com/zhongfly/mpv-winbuild/releases/tag/2026-12-24-af4a2cd749
+Asset: mpv-dev-lgpl-x86_64-20261224-git-af4a2cd749.7z
+File: libmpv-2.dll (x86_64, LGPL build)
+SHA256: f68c93abb41042753aab031d1f3912ce8da6c23f3f40201e4cba1568ebfb374b
+Size: 103905280 bytes
+Downloaded: 2026-12-25
+Upstream: mpv-player/mpv + FFmpeg; LGPL build by zhongfly.

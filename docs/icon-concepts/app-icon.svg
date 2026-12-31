@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.12" y2="1">
+      <stop offset="0" stop-color="#7CC5FF"/>
+      <stop offset="0.42" stop-color="#3E8DFF"/>
+      <stop offset="0.86" stop-color="#1260EE"/>
+      <stop offset="1" stop-color="#0B4ACC"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.27" cy="0.11" r="0.82">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.32"/>
+      <stop offset="0.58" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#glow)"/>
+  <rect x="9" y="9" width="238" height="238" rx="55" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+  <path d="M128 78 C110 66 86 64 64 70 V172 C86 166 110 168 128 180 Z" fill="#FFFFFF" fill-opacity="0.96"/>
+  <path d="M128 78 C146 66 170 64 192 70 V172 C170 166 146 168 128 180 Z" fill="#FFFFFF"/>
+  <path d="M128 82 V178" stroke="#2E7BF2" stroke-width="5" stroke-linecap="round"/>
+  <path d="M84 98 C98 96 110 99 118 104 M84 122 C98 120 110 123 118 128 M84 146 C98 144 110 147 118 152" stroke="#BCE0FF" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M172 98 C158 96 146 99 138 104 M172 122 C158 120 146 123 138 128 M172 146 C158 144 146 147 138 152" stroke="#BCE0FF" stroke-width="4" stroke-linecap="round" fill="none"/>
+</svg>

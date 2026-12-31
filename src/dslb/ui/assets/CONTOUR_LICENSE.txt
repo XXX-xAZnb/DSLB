@@ -1,0 +1,23 @@
+DSLB 等高线底纹来源与许可
+============================
+
+素材名称：Hero Patterns — Topography（无缝 SVG 背景图案）
+作者：Steve Schoger
+来源：https://heropatterns.com/   原始 SVG：https://heropatterns.com/svg/topography.svg
+仓库留存原文件：docs/assets/heropatterns_topography.svg（600×600，四方连续）
+来源记录：docs/assets/HERO_PATTERNS_SOURCE_URL.txt
+
+许可：Creative Commons Attribution 4.0 International（CC BY 4.0）
+- 许可全文：https://creativecommons.org/licenses/by/4.0/
+- 允许复制、再分发、改编与商用，包括本项目；条件是给予适当署名。
+
+本项目署名（同时展示在软件「帮助与关于」内）：
+  "等高线底纹：Hero Patterns — Topography by Steve Schoger (CC BY 4.0, heropatterns.com)"
+
+修改说明：
+- tools/build_contour_assets.py 用 QSvgRenderer 将原 600×600 SVG 以 1200×1200 渲染，提取线条 alpha，
+  分别染成浅色主题蓝 #2D5FA9（透明度 0.42）与深色主题亮蓝 #4E8AE2（透明度 0.30），
+  输出 src/dslb/ui/assets/contour_light.png 与 contour_dark.png（透明底 RGBA 无缝瓷砖）。
+- Qt 端 ui/endfield.py 的 ContourBackground 与 SidebarPanel 以 560px 瓷砖平铺（主区全透明度；侧栏再乘 0.55/0.70），
+  并在顶部管理带/半透明面板下方自然透出。
+- 原 SVG 未改动；仅作为背景等高线底纹使用，不含任何官方游戏素材。
